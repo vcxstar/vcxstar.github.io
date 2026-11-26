@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Porcelain / 碎瓷修复</title>
+  <style>
+    :root {
+      --bg: #eaf2ed;
+      --paper: #fcf8ef;
+      --ink: #123624;
+      --muted: #466052;
+      --gold: #c7a455;
+      --gold-soft: rgba(199, 164, 85, 0.35);
+      --accent: #0f5b35;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      background: linear-gradient(180deg, #edf4ef 0%, #dfece4 100%);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.72;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1.5px solid var(--gold);
+      border-radius: 20px;
+      box-shadow: 0 14px 36px rgba(10, 42, 26, 0.10);
+      padding: 32px 28px 36px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--gold-soft);
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: #edf4ef;
+      border: 1px solid var(--gold-soft);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #fcf8ef;
+    }
+    h1 {
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-size: 28px;
+      margin: 0 0 8px;
+      color: #0b3b22;
+    }
+    .meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-size: 19px;
+      margin: 26px 0 10px;
+      color: #0e4a2b;
+      padding-left: 10px;
+      border-left: 3px solid var(--gold);
+    }
+    p { margin: 10px 0; }
+    ul { margin: 8px 0 12px; padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); text-decoration: underline; }
+    .callout {
+      background: #f3f7f4;
+      border: 1px solid var(--gold-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+    }
+    .footer-nav {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--gold-soft);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      .container { padding: 22px 18px 28px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <div class="brand">Porcelain Atelier · 碎瓷修复</div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <article id="content-en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: November 26, 2026 &middot; App: Porcelain (Porcelain Atelier: Restore Art) &middot; Bundle ID: com.vcxstar.Porcelain</p>
+
+      <div class="callout">
+        <strong>Summary:</strong> Porcelain is an offline-first porcelain restoration puzzle and 3D/AR gallery app. We do not require account registration and do not operate developer backend servers that collect your personal identity. Game progress is stored locally on your device and optionally synced through your private Apple iCloud account. On iOS/iPadOS, third-party advertising is provided by Google AdMob in compliance with Apple App Tracking Transparency (ATT) and regional privacy consent rules.
+      </div>
+
+      <h2>1. Information We Do Not Collect Directly</h2>
+      <p>We do not require you to create an account or sign in to any proprietary service. We do not directly collect, store, or sell your name, phone number, physical address, contacts, or precise GPS location on any developer-owned server.</p>
+
+      <h2>2. Local Storage &amp; iCloud Save Sync</h2>
+      <ul>
+        <li><strong>Local Data:</strong> Your restoration progress, unlocked museum artifacts, audio/haptics/language preferences, AR placement layouts, and processed Apple purchase transaction IDs are stored locally on your device (in Application Support and <code>UserDefaults</code>).</li>
+        <li><strong>Apple iCloud Key-Value Storage:</strong> When iCloud is enabled on your device and you choose to sync your save, game progress is stored in your private Apple iCloud container (<code>NSUbiquitousKeyValueStore</code>). This data is managed exclusively by Apple under the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>; we cannot access your Apple Account or iCloud data.</li>
+      </ul>
+
+      <h2>3. Camera &amp; Photo Library Permissions (AR Gallery)</h2>
+      <ul>
+        <li><strong>Camera (<code>NSCameraUsageDescription</code>):</strong> Used strictly on-device via Apple ARKit to detect surfaces and display 3D porcelain pieces at 1:1 scale on your desk. Camera imagery is processed in real time on your device and is never recorded, transmitted, or uploaded.</li>
+        <li><strong>Photo Library (<code>NSPhotoLibraryAddUsageDescription</code>):</strong> Used only when you explicitly tap the snapshot button in AR mode to save a photo to your local Photos library. We never read or browse your existing photos.</li>
+      </ul>
+
+      <h2>4. In-App Purchases (Apple StoreKit)</h2>
+      <p>All in-app purchases (such as the Curator Collection Pack, Curator Pack Upgrade, Permanent Remove Interstitial Ads, Small Rescue Pack, and Artisan Toolbox) and Restore Purchases are processed exclusively by Apple via StoreKit. We never receive or store your payment card or billing details. We store Apple transaction identifiers locally on-device solely to prevent duplicate item delivery and verify restored entitlements.</p>
+
+      <h2>5. Advertising, UMP Consent &amp; App Tracking Transparency (iOS / iPadOS)</h2>
+      <p>On iOS and iPadOS, the free version of Porcelain displays interstitial ads (which can be permanently removed via an in-app purchase) and optional user-initiated rewarded video ads powered by <strong>Google Mobile Ads (AdMob)</strong> and <strong>Google User Messaging Platform (UMP)</strong>.</p>
+      <ul>
+        <li>Depending on your region (such as the EEA, UK, or certain US states) and your choices in the UMP consent form and the iOS App Tracking Transparency (ATT) prompt, Google AdMob and its ad partners may collect device identifiers (including IDFA if you grant ATT permission), coarse location (derived from IP address), app interaction, crash logs, diagnostics, and advertising performance data to deliver personalized or non-personalized ads and prevent fraud.</li>
+        <li>If you decline ATT tracking or opt out of personalized ads, only non-personalized ads may be requested.</li>
+        <li>Learn how Google uses data from partner apps at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.</li>
+        <li>You can change your tracking preference anytime in <strong>iOS Settings &gt; Privacy &amp; Security &gt; Tracking</strong>, or revisit ad consent options in the app's Settings popup when applicable in your region.</li>
+      </ul>
+      <p>The macOS version does not integrate Google Mobile Ads.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Porcelain is designed for a general audience and is not directed to children under 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, please contact us and we will address it promptly.</p>
+
+      <h2>7. Data Retention &amp; Your Choices</h2>
+      <ul>
+        <li><strong>Delete Local Data:</strong> Uninstalling the app removes all locally stored save files, preferences, and AR maps from your device.</li>
+        <li><strong>Manage iCloud Data:</strong> You can disable or clear iCloud data for Porcelain in your Apple device's iCloud settings.</li>
+        <li><strong>Customer Support Emails:</strong> If you email our support address, we will use your email solely to respond to your inquiry and will not share it with third parties for marketing.</li>
+      </ul>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.</p>
+
+      <h2>9. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or your privacy rights, please contact us at:<br />
+      Email: <a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a></p>
+    </article>
+
+    <!-- CHINESE -->
+    <article id="content-zh" class="hidden">
+      <h1>隐私政策</h1>
+      <p class="meta">生效日期：2026 年 11 月 26 日 &middot; 应用名称：碎瓷修复（Porcelain）&middot; Bundle ID：com.vcxstar.Porcelain</p>
+
+      <div class="callout">
+        <strong>核心说明：</strong>《碎瓷修复》是一款本地优先的古瓷修复解谜与 3D/AR 博物馆鉴赏应用。我们不要求您注册账号，也不设立采集您个人身份信息的自有后端服务器。您的游戏存档保存在本地设备中，并可按需通过您个人的 Apple iCloud 同步。在 iOS/iPadOS 端，第三方广告服务由 Google AdMob 提供，并遵循 Apple 应用跟踪透明度（ATT）及地区隐私同意规范。
+      </div>
+
+      <h2>一、我们不直接收集的信息</h2>
+      <p>本应用无需注册或登录第三方/自有账号。我们不会在开发者自有服务器上直接收集、存储或出售您的姓名、手机号、住址、通讯录或精确 GPS 位置信息。</p>
+
+      <h2>二、本地存储与 iCloud 存档同步</h2>
+      <ul>
+        <li><strong>本地数据：</strong>您的修复关卡进度、已收藏文物清单、音乐/音效/触感/语言偏好、AR 桌面摆放记录以及已处理的 Apple 交易记录 ID 均保存在您的设备本地（应用沙盒与 <code>UserDefaults</code>）。</li>
+        <li><strong>Apple iCloud 同步：</strong>当您在设备上开启 iCloud 并在设置中上传/读取云存档时，进度数据会通过 Apple 提供的私人键值存储（<code>NSUbiquitousKeyValueStore</code>）同步至您的个人 iCloud 账户。相关数据完全受 <a href="https://www.apple.com/legal/privacy/szh/" target="_blank" rel="noopener">Apple 隐私政策</a> 保护，开发者无法读取您的 Apple 账户或云端数据。</li>
+      </ul>
+
+      <h2>三、相机与相册权限（AR 实景展厅）</h2>
+      <ul>
+        <li><strong>相机权限（<code>NSCameraUsageDescription</code>）：</strong>仅用于通过 Apple ARKit 在本地实时识别桌面平面并 1:1 陈列 3D 瓷器模型。相机画面仅在设备端实时处理，不会被录制、保存或上传至任何服务器。</li>
+        <li><strong>相册写入权限（<code>NSPhotoLibraryAddUsageDescription</code>）：</strong>仅在您主动点击 AR 留念拍照按钮时，将拍摄的照片保存至系统相册。本应用不会读取或访问您相册中的任何已有照片。</li>
+      </ul>
+
+      <h2>四、应用内购买（Apple StoreKit）</h2>
+      <p>本应用内所有购买项目（包括馆长典藏包、馆长典藏包差价升级、永久去插屏广告、救场小包及修复师工具箱）以及“恢复购买”均由 Apple 通过 StoreKit 官方通道处理。我们不会获取或存储您的银行卡或账单信息；仅在设备本地记录已交付的 Apple 交易 ID，用于防止重复发放道具及核验已购权益。</p>
+
+      <h2>五、广告服务、UMP 隐私同意与 ATT 授权（iOS / iPadOS）</h2>
+      <p>在 iOS 与 iPadOS 平台上，免费版应用通过 <strong>Google Mobile Ads（AdMob）</strong> 及 <strong>Google User Messaging Platform（UMP）</strong> 展示过关插屏广告（可通过内购永久移除）及玩家主动触发的激励视频广告。</p>
+      <ul>
+        <li>根据您所在地区（如欧盟/英国/加州等）的法规要求，以及您在 UMP 同意弹窗和 iOS 应用跟踪透明度（ATT）弹窗中的选择，Google AdMob 及其广告合作伙伴可能会收集设备标识符（若您允许跟踪则包含 IDFA）、大致位置信息（基于 IP 推断）、产品交互、崩溃与性能诊断及广告投放数据，用于提供个性化或非个性化广告及反欺诈监测。</li>
+        <li>若您拒绝 ATT 跟踪授权或拒绝个性化广告，应用将仅请求非个性化广告。</li>
+        <li>您可查阅 <a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN" target="_blank" rel="noopener">Google 隐私权与条款</a> 了解 Google 如何使用合作伙伴应用数据。</li>
+        <li>您随时可在 <strong>iOS 系统设置 &gt; 隐私与安全性 &gt; 跟踪</strong> 中更改授权，或在适用地区通过本应用“设置”中的广告隐私入口重新调整同意选项。</li>
+      </ul>
+      <p>macOS 版本未集成 Google Mobile Ads 广告 SDK。</p>
+
+      <h2>六、未成年人保护</h2>
+      <p>本应用面向大众用户，并非专门面向 13 周岁以下（或当地法律规定的最低年龄以下）未成年人设计，我们不会在知情的情况下收集未成年人的个人信息。若您发现未成年人向我们提供了个人信息，请通过下方邮箱联系我们及时处理。</p>
+
+      <h2>七、数据保留与您的权利</h2>
+      <ul>
+        <li><strong>删除本地数据：</strong>卸载本应用即可清除设备本地保存的所有存档、偏好设置与 AR 空间地图数据。</li>
+        <li><strong>管理 iCloud 数据：</strong>您可在 Apple 设备的系统 iCloud 设置中关闭同步或清除本应用的云端数据。</li>
+        <li><strong>客服沟通邮件：</strong>如您通过邮件联系客服支持，您的邮箱地址与邮件内容仅用于回复与解决您的问题，不会被用于营销或共享给第三方。</li>
+      </ul>
+
+      <h2>八、政策更新</h2>
+      <p>我们可能会随功能迭代或法律法规变化不时更新本隐私政策。更新后的内容将在本页面公布并标注最新生效日期。</p>
+
+      <h2>九、联系我们</h2>
+      <p>如您对本隐私政策或隐私保护有任何疑问，请通过以下方式联系我们：<br />
+      客服邮箱：<a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a></p>
+    </article>
+
+    <nav class="footer-nav" aria-label="Legal Links">
+      <a href="./terms.html">Terms of Service / 用户协议</a>
+      <span>&middot;</span>
+      <a href="./support.html">Support / 客服支持</a>
+      <span>&middot;</span>
+      <a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a>
+    </nav>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+      document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = (params.get('lang') || '').toLowerCase();
+      if (q.startsWith('zh')) {
+        setLang('zh');
+      } else if (q) {
+        setLang('en');
+      } else {
+        var nav = (navigator.language || 'en').toLowerCase();
+        setLang(nav.startsWith('zh') ? 'zh' : 'en');
+      }
+    })();
+  </script>
+</body>
+</html>

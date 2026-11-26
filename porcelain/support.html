@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Porcelain / 碎瓷修复</title>
+  <style>
+    :root {
+      --bg: #eaf2ed;
+      --paper: #fcf8ef;
+      --ink: #123624;
+      --muted: #466052;
+      --gold: #c7a455;
+      --gold-soft: rgba(199, 164, 85, 0.35);
+      --accent: #0f5b35;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      background: linear-gradient(180deg, #edf4ef 0%, #dfece4 100%);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.72;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1.5px solid var(--gold);
+      border-radius: 20px;
+      box-shadow: 0 14px 36px rgba(10, 42, 26, 0.10);
+      padding: 32px 28px 36px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--gold-soft);
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: #edf4ef;
+      border: 1px solid var(--gold-soft);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #fcf8ef;
+    }
+    h1 {
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-size: 28px;
+      margin: 0 0 8px;
+      color: #0b3b22;
+    }
+    h2 {
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-size: 19px;
+      margin: 26px 0 10px;
+      color: #0e4a2b;
+      padding-left: 10px;
+      border-left: 3px solid var(--gold);
+    }
+    .contact-card {
+      background: #f3f7f4;
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 18px 0 24px;
+    }
+    .email-btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 20px;
+      background: var(--accent);
+      color: #fcf8ef;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+    }
+    .faq-item {
+      margin: 14px 0;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--gold-soft);
+    }
+    .faq-item strong { display: block; color: #0e4a2b; margin-bottom: 4px; }
+    a { color: var(--accent); }
+    .footer-nav {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--gold-soft);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      .container { padding: 22px 18px 28px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <div class="brand">Porcelain Atelier · 碎瓷修复</div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <article id="content-en">
+      <h1>Customer Support</h1>
+      <p>Thank you for playing <strong>Porcelain (Porcelain Atelier: Restore Art)</strong>. If you have questions about purchases, cloud saves, AR display, or feedback, please reach out to us anytime.</p>
+
+      <div class="contact-card">
+        <strong>Contact Email</strong>
+        <p style="margin: 6px 0 10px;">Email us at <strong>bearzhangning@gmail.com</strong>. Please include your device model and iOS/macOS version if reporting an issue.</p>
+        <a class="email-btn" href="mailto:bearzhangning@gmail.com?subject=Porcelain%20Support">Email Support</a>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>How do I restore my purchases on a new device?</strong>
+        Open the <em>Atelier Shop</em> and tap <em>Restore Purchases</em> in the top-right corner while signed in with the same Apple Account. Non-consumable unlocks (Curator Collection Pack &amp; Remove Interstitial Ads) will be restored automatically.
+      </div>
+      <div class="faq-item">
+        <strong>How do I sync my progress with iCloud?</strong>
+        Open <em>Settings</em> from the Home Workshop screen and use the <em>iCloud Save</em> section to upload your current progress or load a cloud backup on another Apple device.
+      </div>
+      <div class="faq-item">
+        <strong>What does "Remove Interstitial Ads" cover?</strong>
+        It permanently disables post-level pop-up interstitial ads. Optional rewarded video ads that you actively choose to watch for bonus hints, blueprints, or extra time remain available.
+      </div>
+      <div class="faq-item">
+        <strong>Why is AR Gallery not available on my device?</strong>
+        AR Gallery requires an ARKit-capable iPhone or iPad with Camera permission granted in iOS Settings.
+      </div>
+    </article>
+
+    <!-- CHINESE -->
+    <article id="content-zh" class="hidden">
+      <h1>客服与技术支持</h1>
+      <p>感谢您游玩<strong>《碎瓷修复》（Porcelain）</strong>。如您在内购权益恢复、iCloud 存档同步、AR 展厅或关卡体验中遇到任何问题，欢迎随时联系我们。</p>
+
+      <div class="contact-card">
+        <strong>联系邮箱</strong>
+        <p style="margin: 6px 0 10px;">请发送邮件至 <strong>bearzhangning@gmail.com</strong>。反馈异常时欢迎附上您的设备型号与系统版本，便于更快定位处理。</p>
+        <a class="email-btn" href="mailto:bearzhangning@gmail.com?subject=%E7%A2%8E%E7%93%B7%E4%BF%AE%E5%A4%8D%20%E5%AE%A2%E6%9C%8D%E6%94%AF%E6%8C%81">发送邮件联系客服</a>
+      </div>
+
+      <h2>常见问题</h2>
+      <div class="faq-item">
+        <strong>更换设备后如何恢复已购买的权益？</strong>
+        请登录您原购买时使用的 Apple 账户，进入应用内的「工坊商店」，点击右上角「恢复购买」，即可恢复「馆长典藏包」与「永久去插屏广告」等非消耗型永久权益。
+      </div>
+      <div class="faq-item">
+        <strong>如何使用 iCloud 跨设备同步进度？</strong>
+        在首页点击「设置」，找到「iCloud 存档」卡片，可手动上传当前进度或从云端载入备份存档。
+      </div>
+      <div class="faq-item">
+        <strong>购买“永久去插屏广告”后为什么还能看到激励视频入口？</strong>
+        永久去广告权益用于彻底移除过关后的插屏弹窗广告；需要玩家主动点击以免费领取延时或道具的激励视频入口会按需保留，绝不强制弹出。
+      </div>
+      <div class="faq-item">
+        <strong>为什么无法打开 AR 实景展厅？</strong>
+        AR 实景功能需要支持 ARKit 的 iPhone / iPad 设备，并在系统设置中允许本应用访问相机权限。
+      </div>
+    </article>
+
+    <nav class="footer-nav" aria-label="Legal Links">
+      <a href="./privacy.html">Privacy Policy / 隐私政策</a>
+      <span>&middot;</span>
+      <a href="./terms.html">Terms of Service / 用户协议</a>
+      <span>&middot;</span>
+      <a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a>
+    </nav>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+      document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = (params.get('lang') || '').toLowerCase();
+      if (q.startsWith('zh')) {
+        setLang('zh');
+      } else if (q) {
+        setLang('en');
+      } else {
+        var nav = (navigator.language || 'en').toLowerCase();
+        setLang(nav.startsWith('zh') ? 'zh' : 'en');
+      }
+    })();
+  </script>
+</body>
+</html>
