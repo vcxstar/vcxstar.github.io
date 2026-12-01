@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Press Kit — Porcelain: Art Jigsaw Puzzle</title>
+  <meta name="description" content="Official Press Kit for Porcelain: Art Jigsaw Puzzle — Restore 117 antique Chinese porcelains shard by shard with crisp ceramic ASMR and display them at 1:1 scale in AR on iPhone & iPad." />
+
+  <!-- Open Graph / Social Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Porcelain: Art Jigsaw Puzzle — Official Press Kit" />
+  <meta property="og:description" content="Restore 117 antique Chinese porcelains shard by shard with crisp ceramic ASMR, then place them onto your real desk at 1:1 scale via ARKit." />
+  <meta property="og:url" content="https://vcxstar.github.io/porcelain/press.html" />
+  <meta property="og:image" content="https://vcxstar.github.io/porcelain/press-assets/brand/og-cover-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Porcelain: Art Jigsaw Puzzle — Press Kit" />
+  <meta name="twitter:description" content="117 antique porcelains, crisp ceramic ASMR, 360° 3D Studio & 1:1 ARKit desk display. Free on iPhone & iPad." />
+  <meta name="twitter:image" content="https://vcxstar.github.io/porcelain/press-assets/brand/og-cover-1200x630.jpg" />
+
+  <link rel="icon" type="image/png" href="./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png" />
+
+  <style>
+    :root {
+      --bg-top: #edf4ef;
+      --bg-bottom: #dceae1;
+      --paper: #fcf8ef;
+      --paper-soft: #f5efe2;
+      --celadon-card: #f1f7f3;
+      --ink: #123624;
+      --ink-deep: #0a2d1b;
+      --muted: #4a6556;
+      --gold: #c7a455;
+      --gold-soft: rgba(199, 164, 85, 0.34);
+      --gold-line: rgba(199, 164, 85, 0.55);
+      --accent: #0f5b35;
+      --accent-hover: #0b4729;
+      --shadow-lg: 0 18px 46px rgba(10, 42, 26, 0.10);
+      --shadow-sm: 0 6px 18px rgba(10, 42, 26, 0.07);
+      --serif: "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 28px 18px 64px;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(255, 252, 242, 0.65), transparent 40%),
+        linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sheet {
+      max-width: 1040px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1.5px solid var(--gold);
+      border-radius: 24px;
+      box-shadow: var(--shadow-lg);
+      padding: 28px 36px 40px;
+      position: relative;
+    }
+
+    .sheet::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(199, 164, 85, 0.25);
+      border-radius: 17px;
+      pointer-events: none;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--gold-soft);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+    }
+
+    .brand img {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      box-shadow: 0 2px 6px rgba(10, 42, 26, 0.14);
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .quick-nav {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13.5px;
+    }
+
+    .quick-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .quick-nav a:hover {
+      color: var(--accent);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 4px;
+      background: #edf4ef;
+      border: 1px solid var(--gold-soft);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: var(--paper);
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+      padding: 6px 4px 28px;
+      border-bottom: 1px solid var(--gold-soft);
+    }
+
+    .hero-icon-wrap {
+      position: relative;
+      width: 140px;
+      height: 140px;
+    }
+
+    .hero-icon {
+      width: 140px;
+      height: 140px;
+      border-radius: 31px;
+      display: block;
+      box-shadow: 0 14px 30px rgba(10, 42, 26, 0.16);
+      border: 1px solid rgba(199, 164, 85, 0.35);
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #a47e2b;
+      margin: 0 0 6px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: 36px;
+      line-height: 1.16;
+      margin: 0 0 10px;
+      color: var(--ink-deep);
+      letter-spacing: -0.01em;
+    }
+
+    .hero-lead {
+      margin: 0 0 20px;
+      font-size: 16.5px;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.14s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--paper);
+      border-color: var(--gold);
+      box-shadow: 0 6px 16px rgba(15, 91, 53, 0.22);
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--celadon-card);
+      color: var(--ink-deep);
+      border-color: var(--gold-line);
+    }
+
+    .btn-secondary:hover { background: #e4efe8; }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--accent);
+      border-color: var(--gold-soft);
+    }
+
+    .btn-ghost:hover { background: var(--paper-soft); }
+
+    .btn-sm {
+      padding: 6px 13px;
+      font-size: 12.5px;
+    }
+
+    /* Highlight Metrics Strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 24px 0 30px;
+    }
+
+    .stat-card {
+      background: var(--celadon-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-align: center;
+      min-width: 0;
+    }
+
+    .stat-val {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--ink-deep);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Two-column editorial layout */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+      margin-bottom: 34px;
+    }
+
+    .factsheet {
+      background: var(--celadon-card);
+      border: 1px solid var(--gold-line);
+      border-radius: 16px;
+      padding: 20px 20px 18px;
+    }
+
+    .factsheet h2 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .fact-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .fact-list li {
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--gold-soft);
+      font-size: 13.5px;
+    }
+
+    .fact-list li:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .fact-k {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #8f6f26;
+      margin-bottom: 2px;
+    }
+
+    .fact-v {
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .fact-v a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-size: 22px;
+      margin: 0 0 14px;
+      color: #0e4a2b;
+      padding-left: 11px;
+      border-left: 3px solid var(--gold);
+      line-height: 1.3;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 { margin-bottom: 0; }
+
+    .pitch-box {
+      background: var(--paper-soft);
+      border: 1px solid var(--gold-line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      position: relative;
+    }
+
+    .pitch-box-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .pitch-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8f6f26;
+    }
+
+    .pitch-box p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .feature-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .feature-list li {
+      background: #fffdf8;
+      border: 1px solid var(--gold-soft);
+      border-radius: 12px;
+      padding: 12px 15px;
+      font-size: 14.5px;
+    }
+
+    .feature-list strong {
+      color: var(--ink-deep);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* Section divider */
+    .section-block {
+      padding-top: 28px;
+      margin-top: 28px;
+      border-top: 1px solid var(--gold-soft);
+    }
+
+    /* Video / B-Roll Card */
+    .video-card {
+      background: linear-gradient(135deg, #edf4ef 0%, #f8f2e4 100%);
+      border: 1px solid var(--gold-line);
+      border-radius: 16px;
+      padding: 24px 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .video-card-copy {
+      max-width: 650px;
+    }
+
+    .video-card-copy h3 {
+      margin: 0 0 6px;
+      font-family: var(--serif);
+      font-size: 19px;
+      color: var(--ink-deep);
+    }
+
+    .video-card-copy p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .video-embed {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--gold-line);
+      background: #0d2618;
+    }
+
+    .video-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: #edf4ef;
+      border: 1px solid var(--gold-soft);
+      border-radius: 999px;
+      padding: 4px;
+    }
+
+    .tabs button {
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .tabs button.active {
+      background: var(--accent);
+      color: var(--paper);
+    }
+
+    /* Asset Cards */
+    .brand-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .asset-card {
+      background: #fffdf8;
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+
+    .asset-preview {
+      position: relative;
+      background: #edf4ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      cursor: zoom-in;
+      min-height: 200px;
+    }
+
+    .asset-preview.checker {
+      background-image:
+        linear-gradient(45deg, #e7efe9 25%, transparent 25%),
+        linear-gradient(-45deg, #e7efe9 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e7efe9 75%),
+        linear-gradient(-45deg, transparent 75%, #e7efe9 75%);
+      background-size: 18px 18px;
+      background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+      background-color: #f8fbf9;
+    }
+
+    .asset-preview img {
+      max-width: 100%;
+      max-height: 190px;
+      width: auto;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    .asset-preview:hover img { transform: scale(1.025); }
+
+    .asset-meta {
+      padding: 12px 14px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-top: 1px solid rgba(199, 164, 85, 0.2);
+      margin-top: auto;
+    }
+
+    .asset-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-deep);
+      line-height: 1.3;
+    }
+
+    .asset-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Screenshot Grids */
+    .shots-grid-iphone {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .shots-grid-ipad {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .artifacts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .artifacts-grid .asset-meta {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .artifacts-grid .asset-meta .dl-link {
+      align-self: stretch;
+      text-align: center;
+      padding: 6px 10px;
+    }
+
+    .shot-card {
+      background: #fffdf8;
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+
+    .shot-thumb {
+      display: block;
+      width: 100%;
+      background: #eaf2ed;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .shot-thumb img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.22s ease;
+    }
+
+    .shot-thumb:hover img { transform: scale(1.02); }
+
+    .shot-foot {
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12.5px;
+      border-top: 1px solid rgba(199, 164, 85, 0.2);
+    }
+
+    .shot-foot span {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .dl-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--celadon-card);
+      border: 1px solid var(--gold-soft);
+    }
+
+    .dl-link:hover {
+      background: var(--accent);
+      color: var(--paper);
+    }
+
+    /* Promo Code & Permission Banner */
+    .press-footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 18px;
+    }
+
+    .callout-card {
+      background: var(--celadon-card);
+      border: 1px solid var(--gold-line);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+
+    .callout-card h3 {
+      margin: 0 0 8px;
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--ink-deep);
+    }
+
+    .callout-card p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .callout-card p:last-child { margin-bottom: 0; }
+
+    /* Footer */
+    .footer-nav {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--gold-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .footer-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover { text-decoration: underline; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 26, 18, 0.86);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 24px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-inner {
+      max-width: 92vw;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-inner img {
+      max-width: 88vw;
+      max-height: 78vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      background: #f5f9f6;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #fcf8ef;
+      font-size: 14px;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(252, 248, 239, 0.35);
+      background: rgba(15, 91, 53, 0.85);
+      color: #fcf8ef;
+      font-size: 22px;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink-deep);
+      color: var(--paper);
+      border: 1px solid var(--gold);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1000;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .editorial-grid { grid-template-columns: minmax(0, 1fr); }
+      .brand-grid { grid-template-columns: minmax(0, 1fr); }
+      .shots-grid-iphone { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .shots-grid-ipad { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .artifacts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .press-footer-grid { grid-template-columns: minmax(0, 1fr); }
+      .stats-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 640px) {
+      body { padding: 12px 10px 44px; }
+      .sheet { padding: 18px 16px 26px; border-radius: 18px; overflow-x: clip; }
+      .sheet::before { inset: 6px; border-radius: 13px; }
+      .brand { font-size: 14px; }
+      .hero { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 2px 0 22px; }
+      .hero-icon-wrap, .hero-icon { width: 88px; height: 88px; border-radius: 20px; }
+      h1 { font-size: 25px; }
+      .hero-lead { font-size: 14.5px; }
+      .cta-row .btn { width: 100%; }
+      .stat-val { font-size: 18px; }
+      .stat-card { padding: 12px 10px; }
+      .quick-nav { display: none; }
+      .shots-grid-ipad { grid-template-columns: minmax(0, 1fr); }
+      .shot-foot { padding: 8px 9px; font-size: 11.5px; }
+      .video-card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <img src="./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png" alt="Porcelain Icon" />
+        <span>Porcelain Atelier &middot; Press Kit</span>
+      </div>
+      <div class="top-actions">
+        <nav class="quick-nav" aria-label="Page Sections">
+          <a href="#factsheet" data-en="Factsheet" data-zh="信息速览">Factsheet</a>
+          <a href="#media" data-en="Brand & Icons" data-zh="图标素材">Brand &amp; Icons</a>
+          <a href="#screenshots" data-en="Screenshots" data-zh="高清截图">Screenshots</a>
+          <a href="#artifacts" data-en="Cutouts" data-zh="透明底文物">Cutouts</a>
+          <a href="#codes" data-en="Review Codes" data-zh="评测兑换码">Review Codes</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+          <button id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-icon-wrap">
+        <img class="hero-icon" src="./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png" alt="Porcelain App Icon" />
+      </div>
+      <div>
+        <p class="eyebrow" data-en="OFFICIAL PRESS KIT &middot; iPHONE &amp; iPAD" data-zh="官方媒体资料包 &middot; iPhone &amp; iPad">OFFICIAL PRESS KIT &middot; iPHONE &amp; iPAD</p>
+        <h1 data-en="Porcelain: Art Jigsaw Puzzle" data-zh="《碎瓷修复》Porcelain">Porcelain: Art Jigsaw Puzzle</h1>
+        <p class="hero-lead" data-en="Restore 117 antique Chinese porcelains shard by shard with crisp ceramic ASMR, then place your mended vessels right onto your real desk at true 1:1 physical scale via ARKit." data-zh="在宋韵青瓷宣纸工坊中亲手拼复 117 件传世古瓷，聆听清脆瓷音 ASMR，并通过 ARKit 将修好的文物以 1:1 真实物理尺寸陈列在现实桌面上。">
+          Restore 117 antique Chinese porcelains shard by shard with crisp ceramic ASMR, then place your mended vessels right onto your real desk at true 1:1 physical scale via ARKit.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./press-assets/Porcelain-PressKit-Assets.zip" download>
+            <span data-en="Download All Assets (.zip · 15.6 MB)" data-zh="打包下载全部素材 (.zip · 15.6 MB)">Download All Assets (.zip &middot; 15.6 MB)</span>
+          </a>
+          <a class="btn btn-secondary" href="https://apps.apple.com/app/id6839572131" target="_blank" rel="noopener">
+            <span data-en="View on App Store ↗" data-zh="前往 App Store ↗">View on App Store ↗</span>
+          </a>
+          <a class="btn btn-ghost" href="mailto:bearzhangning@gmail.com?subject=%5BPress%5D%20Porcelain%20Review%20Code%20Request">
+            <span data-en="Request Review Code" data-zh="申请媒体评测兑换码">Request Review Code</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics Strip -->
+    <section class="stats-strip" aria-label="Highlights">
+      <div class="stat-card">
+        <div class="stat-val">117</div>
+        <div class="stat-label" data-en="Curated Antique Porcelains" data-zh="件传世古瓷馆藏">Curated Antique Porcelains</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">360° &amp; 1:1 AR</div>
+        <div class="stat-label" data-en="Real-Scale ARKit Display" data-zh="真实物理尺寸 AR 陈列">Real-Scale ARKit Display</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">11</div>
+        <div class="stat-label" data-en="Full App Store Localizations" data-zh="国语言完整本地化">Full App Store Localizations</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" data-en="Free · No Subs" data-zh="免费游玩 · 零订阅">Free &middot; No Subs</div>
+        <div class="stat-label" data-en="Offline-First · ~78 MB App" data-zh="支持离线 · 78 MB 轻量包体">Offline-First &middot; ~78 MB App</div>
+      </div>
+    </section>
+
+    <!-- Factsheet + Description -->
+    <section id="factsheet" class="editorial-grid">
+      <aside class="factsheet">
+        <h2 data-en="Factsheet" data-zh="基础信息速览">Factsheet</h2>
+        <ul class="fact-list">
+          <li>
+            <span class="fact-k" data-en="App Title" data-zh="游戏名称">App Title</span>
+            <span class="fact-v">Porcelain: Art Jigsaw Puzzle</span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Developer" data-zh="开发者">Developer</span>
+            <span class="fact-v" data-en="Independent Developer (Porcelain Atelier)" data-zh="独立开发者（Porcelain Atelier）">Independent Developer (Porcelain Atelier)</span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Release Date" data-zh="上线时间">Release Date</span>
+            <span class="fact-v" data-en="December 2026 (v1.0)" data-zh="2026 年 12 月（v1.0）">December 2026 (v1.0)</span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Platforms" data-zh="支持平台">Platforms</span>
+            <span class="fact-v">iPhone &amp; iPad (iOS / iPadOS)</span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="App Store" data-zh="商店链接">App Store</span>
+            <span class="fact-v"><a href="https://apps.apple.com/app/id6839572131" target="_blank" rel="noopener">apps.apple.com/app/id6839572131</a></span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Pricing &amp; Monetization" data-zh="定价与内购模式">Pricing &amp; Monetization</span>
+            <span class="fact-v" data-en="Free download (all 117 puzzles + first 5 artifacts in 3D/AR free). Optional one-time IAP: No Interstitial Ads ($4.99), Curator's Pack — all 117 3D/AR + ad-free ($9.99), Upgrade ($4.99). Zero subscriptions." data-zh="免费下载（全部 117 关拼图 + 前 5 件 3D/AR 免费体验）。可选一次性买断：去插屏广告 ($4.99)、馆长典藏包全 117 件 3D/AR + 去广告 ($9.99)、补差价升级 ($4.99)。无任何订阅。">
+              Free download (all 117 puzzles + first 5 artifacts in 3D/AR free). Optional one-time IAP: No Interstitial Ads ($4.99), Curator's Pack — all 117 3D/AR + ad-free ($9.99), Upgrade ($4.99). Zero subscriptions.
+            </span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Languages (11)" data-zh="支持语言（11 种）">Languages (11)</span>
+            <span class="fact-v">EN, ZH-Hans, ZH-Hant, JA, KO, FR, DE, ES, PT-BR, IT, RU</span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Tech Highlights" data-zh="苹果原生技术">Tech Highlights</span>
+            <span class="fact-v" data-en="Native SwiftUI, ARKit 1:1 scale placement, On-Demand Resources (78 MB base app), Apple iCloud Sync" data-zh="原生 SwiftUI、ARKit 1:1 实景陈列、ODR 按需资源分发（主包约 78 MB）、iCloud 存档同步">Native SwiftUI, ARKit 1:1 scale placement, On-Demand Resources (78 MB base app), Apple iCloud Sync</span>
+          </li>
+          <li>
+            <span class="fact-k" data-en="Press Contact" data-zh="媒体联系邮箱">Press Contact</span>
+            <span class="fact-v">
+              <a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a>
+              &nbsp;
+              <button type="button" class="btn btn-ghost btn-sm" style="padding:2px 8px;font-size:11px;" onclick="copyText('bearzhangning@gmail.com')" data-en="Copy" data-zh="复制">Copy</button>
+            </span>
+          </li>
+        </ul>
+      </aside>
+
+      <div>
+        <div class="section-head">
+          <h2 data-en="About the Game" data-zh="作品介绍">About the Game</h2>
+        </div>
+
+        <!-- Copyable Elevator Pitch -->
+        <div class="pitch-box">
+          <div class="pitch-box-head">
+            <span class="pitch-label" data-en="One-Line Pitch (Ready to Quote)" data-zh="一句话卖点（可直接引用）">One-Line Pitch (Ready to Quote)</span>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="copyById('pitch-short')" data-en="Copy Quote" data-zh="复制文案">Copy Quote</button>
+          </div>
+          <p id="pitch-short" data-en="Porcelain is a tranquil ceramic restoration puzzle and 1:1 scale AR museum for iPhone and iPad—mend 117 antique Chinese porcelains shard by shard with crisp ASMR clinks, then place each restored masterpiece right onto your real desk." data-zh="《碎瓷修复》（Porcelain）是一款面向 iPhone 与 iPad 的治愈系古瓷修复拼图与 1:1 AR 掌上博物馆——在清脆瓷音 ASMR 中亲手复原 117 件传世古瓷，并将修好的珍品以真实物理尺寸摆上现实桌面。">
+            Porcelain is a tranquil ceramic restoration puzzle and 1:1 scale AR museum for iPhone and iPad—mend 117 antique Chinese porcelains shard by shard with crisp ASMR clinks, then place each restored masterpiece right onto your real desk.
+          </p>
+        </div>
+
+        <!-- Copyable 100-Word Blurb -->
+        <div class="pitch-box">
+          <div class="pitch-box-head">
+            <span class="pitch-label" data-en="Short Description (~100 Words)" data-zh="媒体百字简介">Short Description (~100 Words)</span>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="copyById('pitch-long')" data-en="Copy Blurb" data-zh="复制简介">Copy Blurb</button>
+          </div>
+          <p id="pitch-long" data-en="Step into a serene Song-dynasty inspired atelier and bring 117 museum-grade Chinese porcelains back to life, shard by shard. Crafted by an indie developer for iPhone and iPad, Porcelain pairs tactile ceramic restoration puzzles and soothing guqin ambience with real historical provenance and auction stories. Feel crisp haptics and authentic porcelain clinks as irregular fragments snap seamlessly together, then inspect your restored treasures in a 360° 3D studio or place them at true 1:1 physical scale on your desk with ARKit. Free to play offline across all 117 levels—with zero subscriptions." data-zh="推开宋韵青瓷工坊之门，在一片片碎瓷的清脆咬合中，亲手让 117 件博物馆级传世古瓷重焕光彩。《碎瓷修复》由独立开发者为 iPhone 与 iPad 原生精调打造，将细腻的触感拼图、古琴禅意声景与真实的器物年代、拍卖传奇融为一体。每完成一件修复，藏品便会收入你的私人博物馆——前 5 件珍品免费开放 360° 3D 影棚鉴赏与 ARKit 1:1 真实尺寸桌面陈列。全 117 关拼图免费且支持离线游玩，无任何订阅套路。">
+            Step into a serene Song-dynasty inspired atelier and bring 117 museum-grade Chinese porcelains back to life, shard by shard. Crafted by an indie developer for iPhone and iPad, Porcelain pairs tactile ceramic restoration puzzles and soothing guqin ambience with real historical provenance and auction stories. Feel crisp haptics and authentic porcelain clinks as irregular fragments snap seamlessly together, then inspect your restored treasures in a 360° 3D studio or place them at true 1:1 physical scale on your desk with ARKit. Free to play offline across all 117 levels—with zero subscriptions.
+          </p>
+        </div>
+
+        <h2 data-en="Key Features" data-zh="核心特色">Key Features</h2>
+        <ul class="feature-list">
+          <li>
+            <strong data-en="117 Curated Imperial &amp; Auction Masterpieces" data-zh="117 件精选传世名瓷与文物故事">117 Curated Imperial &amp; Auction Masterpieces</strong>
+            <span data-en="Spanning Song, Yuan, Ming, and Qing dynasties—from Ru celadon and Yuan blue-and-white jars to Qianlong falangcai bowls—each with historical provenance and auction notes." data-zh="涵盖宋、元、明、清四朝名窑——从汝窑青瓷、元青花大罐到乾隆珐琅彩瓷碗，每件皆配有真实年代、器型与传世拍卖故事。">Spanning Song, Yuan, Ming, and Qing dynasties—from Ru celadon and Yuan blue-and-white jars to Qianlong falangcai bowls—each with historical provenance and auction notes.</span>
+          </li>
+          <li>
+            <strong data-en="Crisp Ceramic ASMR &amp; Tactile Shard Restoration" data-zh="清脆瓷音 ASMR 与沉浸式碎瓷拼接">Crisp Ceramic ASMR &amp; Tactile Shard Restoration</strong>
+            <span data-en="Drag hand-shaped irregular ceramic shards across a rice-paper worktable with multi-layered porcelain snap audio, gentle haptics, and optional Auto Tidy, Hint, and X-Ray Blueprint tools." data-zh="在宣纸青瓷盘面上拖拽不规则碎瓷片，体验多段连击瓷音与细腻震动反馈，并可按需使用一键整理、智能提示与透视蓝图辅助。">Drag hand-shaped irregular ceramic shards across a rice-paper worktable with multi-layered porcelain snap audio, gentle haptics, and optional Auto Tidy, Hint, and X-Ray Blueprint tools.</span>
+          </li>
+          <li>
+            <strong data-en="360° 3D Studio &amp; True 1:1 Scale ARKit Desk Display" data-zh="360° 3D 影棚鉴赏与 1:1 真实尺寸 AR 陈列">360° 3D Studio &amp; True 1:1 Scale ARKit Desk Display</strong>
+            <span data-en="Inspect glaze curves in 3D and place restored vessels on your real desk at true physical dimensions via ARKit (with built-in photo capture). Free for the first 5 treasures." data-zh="360° 旋转细赏釉色纹饰，并通过 ARKit 按文物真实厘米尺寸将瓷器 1:1 摆上现实书桌拍照留念（前 5 件完全免费体验）。">Inspect glaze curves in 3D and place restored vessels on your real desk at true physical dimensions via ARKit (with built-in photo capture). Free for the first 5 treasures.</span>
+          </li>
+          <li>
+            <strong data-en="Lightweight Native Craft (~78 MB + On-Demand Resources)" data-zh="原生轻量化打磨（78 MB 主包 + ODR 按需下载）">Lightweight Native Craft (~78 MB + On-Demand Resources)</strong>
+            <span data-en="Built natively for iPhone and iPad with On-Demand Resources for 3D models (Lv. 6–117), offline-first play, optional iCloud sync, and fair one-time purchases with zero subscriptions." data-zh="为 iPhone 与 iPad 双端原生精调，第 6–117 关 3D 模型采用苹果 ODR 按需分发保持 78 MB 轻量下载；支持离线游玩、iCloud 同步及公平一次性买断。">Built natively for iPhone and iPad with On-Demand Resources for 3D models (Lv. 6–117), offline-first play, optional iCloud sync, and fair one-time purchases with zero subscriptions.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Video / B-Roll Section -->
+    <section id="video" class="section-block">
+      <div class="section-head">
+        <h2 data-en="Gameplay &amp; AR Video" data-zh="实机玩法与 AR 演示视频">Gameplay &amp; AR Video</h2>
+      </div>
+      <!-- Auto-upgrades to YouTube player once TRAILER_YOUTUBE_ID is set in script below -->
+      <div id="video-embed-container" class="video-embed hidden"></div>
+      <div id="video-broll-card" class="video-card">
+        <div class="video-card-copy">
+          <h3 data-en="15s Gameplay + 1:1 AR Desk Demo &amp; Clean B-Roll" data-zh="15 秒实机拼接 + 1:1 AR 桌面演示 &amp; 无字幕纯净素材">15s Gameplay + 1:1 AR Desk Demo &amp; Clean B-Roll</h3>
+          <p data-en="Need a clean, watermark-free 9:16 vertical clip or 16:9 B-roll with pure ceramic ASMR audio for YouTube Shorts, Reels, or a review edit? Email us and we'll send a direct high-bitrate download link." data-zh="如需无水印、无字幕、纯原生瓷音 ASMR 的 9:16 竖屏切片或 16:9 高码率实机录屏用于测评剪辑与二创，欢迎直接邮件联系获取原片直链。">
+            Need a clean, watermark-free 9:16 vertical clip or 16:9 B-roll with pure ceramic ASMR audio for YouTube Shorts, Reels, or a review edit? Email us and we'll send a direct high-bitrate download link.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="mailto:bearzhangning@gmail.com?subject=%5BPress%5D%20Porcelain%20B-Roll%20Video%20Request">
+          <span data-en="Request Clean B-Roll" data-zh="索取无字幕实机原片">Request Clean B-Roll</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Brand & Icons -->
+    <section id="media" class="section-block">
+      <div class="section-head">
+        <h2 data-en="App Icon &amp; Social Cover" data-zh="应用图标与社交分享头图">App Icon &amp; Social Cover</h2>
+        <a class="btn btn-ghost btn-sm" href="./press-assets/Porcelain-PressKit-Assets.zip" download data-en="Download All (.zip)" data-zh="一键打包下载 (.zip)">Download All (.zip)</a>
+      </div>
+
+      <div class="brand-grid">
+        <div class="asset-card">
+          <div class="asset-preview" onclick="openLightbox('./press-assets/brand/Porcelain-AppIcon-1024.png', 'App Icon — Full Square PNG (1024×1024)')">
+            <img src="./press-assets/brand/Porcelain-AppIcon-1024.png" alt="Porcelain App Icon Square 1024" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="App Icon (Square)" data-zh="App 图标（原始方图）">App Icon (Square)</div>
+              <div class="asset-sub">PNG &middot; 1024 &times; 1024 px</div>
+            </div>
+            <a class="dl-link" href="./press-assets/brand/Porcelain-AppIcon-1024.png" download>PNG ↓</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview checker" onclick="openLightbox('./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png', 'App Icon — iOS Rounded Transparent PNG (1024×1024)')">
+            <img src="./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png" alt="Porcelain App Icon Rounded Transparent PNG" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="App Icon (iOS Rounded)" data-zh="App 图标（圆角透明底）">App Icon (iOS Rounded)</div>
+              <div class="asset-sub">RGBA PNG &middot; 1024 &times; 1024 px</div>
+            </div>
+            <a class="dl-link" href="./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png" download>PNG ↓</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview" onclick="openLightbox('./press-assets/brand/og-cover-1200x630.jpg', 'Feature Banner / Social Cover (1200×630)')">
+            <img src="./press-assets/brand/og-cover-1200x630.jpg" alt="Porcelain Feature Banner 1200x630" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="Feature Banner" data-zh="社交分享头图 / 横幅">Feature Banner</div>
+              <div class="asset-sub">JPG &middot; 1200 &times; 630 px</div>
+            </div>
+            <a class="dl-link" href="./press-assets/brand/og-cover-1200x630.jpg" download>JPG ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section id="screenshots" class="section-block">
+      <div class="section-head">
+        <h2 data-en="High-Resolution Screenshots" data-zh="高清实机展示图">High-Resolution Screenshots</h2>
+        <div class="tabs" role="tablist" aria-label="Device Screenshots">
+          <button id="tab-iphone" type="button" class="active" onclick="setShotTab('iphone')">iPhone 6.7&quot; (5)</button>
+          <button id="tab-ipad" type="button" onclick="setShotTab('ipad')">iPad Pro 13&quot; (5)</button>
+        </div>
+      </div>
+
+      <!-- iPhone Panel -->
+      <div id="panel-iphone" class="shots-grid-iphone">
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/iphone/01-iphone-gameplay.jpg', 'iPhone — Tactile Porcelain Restoration Gameplay')">
+            <img src="./press-assets/thumbs/iphone/01-iphone-gameplay.jpg" alt="iPhone Gameplay" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="01 · Gameplay" data-zh="01 · 碎瓷拼图">01 &middot; Gameplay</span>
+            <a class="dl-link" href="./press-assets/screenshots/iphone/01-iphone-gameplay.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/iphone/02-iphone-restored.jpg', 'iPhone — Artifact Restored & Provenance')">
+            <img src="./press-assets/thumbs/iphone/02-iphone-restored.jpg" alt="iPhone Restored Artifact" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="02 · Restored" data-zh="02 · 复原藏品">02 &middot; Restored</span>
+            <a class="dl-link" href="./press-assets/screenshots/iphone/02-iphone-restored.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/iphone/03-iphone-3d-ar.jpg', 'iPhone — 360° 3D Studio & 1:1 AR')">
+            <img src="./press-assets/thumbs/iphone/03-iphone-3d-ar.jpg" alt="iPhone 3D and AR Studio" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="03 · 3D &amp; AR" data-zh="03 · 3D 与 AR">03 &middot; 3D &amp; AR</span>
+            <a class="dl-link" href="./press-assets/screenshots/iphone/03-iphone-3d-ar.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/iphone/04-iphone-gallery.jpg', 'iPhone — Private Porcelain Museum Gallery')">
+            <img src="./press-assets/thumbs/iphone/04-iphone-gallery.jpg" alt="iPhone Museum Gallery" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="04 · Gallery" data-zh="04 · 私人博物馆">04 &middot; Gallery</span>
+            <a class="dl-link" href="./press-assets/screenshots/iphone/04-iphone-gallery.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/iphone/05-iphone-workshop.jpg', 'iPhone — Song Celadon Home Workshop')">
+            <img src="./press-assets/thumbs/iphone/05-iphone-workshop.jpg" alt="iPhone Home Workshop" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="05 · Workshop" data-zh="05 · 青瓷工坊">05 &middot; Workshop</span>
+            <a class="dl-link" href="./press-assets/screenshots/iphone/05-iphone-workshop.jpg" download>HD ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- iPad Panel -->
+      <div id="panel-ipad" class="shots-grid-ipad hidden">
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/ipad/01-ipad-gameplay.jpg', 'iPad Pro 13&quot; — Tactile Restoration Gameplay')">
+            <img src="./press-assets/thumbs/ipad/01-ipad-gameplay.jpg" alt="iPad Gameplay" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="01 · iPad Gameplay" data-zh="01 · iPad 拼图盘面">01 &middot; iPad Gameplay</span>
+            <a class="dl-link" href="./press-assets/screenshots/ipad/01-ipad-gameplay.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/ipad/02-ipad-restored.jpg', 'iPad Pro 13&quot; — Restored Masterpiece')">
+            <img src="./press-assets/thumbs/ipad/02-ipad-restored.jpg" alt="iPad Restored" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="02 · iPad Restored" data-zh="02 · iPad 复原喜报">02 &middot; iPad Restored</span>
+            <a class="dl-link" href="./press-assets/screenshots/ipad/02-ipad-restored.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/ipad/03-ipad-3d-ar.jpg', 'iPad Pro 13&quot; — 360° 3D Studio & 1:1 AR')">
+            <img src="./press-assets/thumbs/ipad/03-ipad-3d-ar.jpg" alt="iPad 3D and AR Studio" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="03 · iPad 3D &amp; AR" data-zh="03 · iPad 3D 影棚">03 &middot; iPad 3D &amp; AR</span>
+            <a class="dl-link" href="./press-assets/screenshots/ipad/03-ipad-3d-ar.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/ipad/04-ipad-gallery.jpg', 'iPad Pro 13&quot; — Private Porcelain Museum')">
+            <img src="./press-assets/thumbs/ipad/04-ipad-gallery.jpg" alt="iPad Gallery" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="04 · iPad Gallery" data-zh="04 · iPad 馆藏图鉴">04 &middot; iPad Gallery</span>
+            <a class="dl-link" href="./press-assets/screenshots/ipad/04-ipad-gallery.jpg" download>HD ↓</a>
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-thumb" onclick="openLightbox('./press-assets/screenshots/ipad/05-ipad-workshop.jpg', 'iPad Pro 13&quot; — Song Celadon Workshop')">
+            <img src="./press-assets/thumbs/ipad/05-ipad-workshop.jpg" alt="iPad Workshop" loading="lazy" />
+          </div>
+          <div class="shot-foot">
+            <span data-en="05 · iPad Workshop" data-zh="05 · iPad 工坊首页">05 &middot; iPad Workshop</span>
+            <a class="dl-link" href="./press-assets/screenshots/ipad/05-ipad-workshop.jpg" download>HD ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Artifact Cutouts -->
+    <section id="artifacts" class="section-block">
+      <div class="section-head">
+        <h2 data-en="Transparent Artifact Cutouts (Thumbnail-Ready PNG)" data-zh="透明底代表文物素材（封面与排版专用 PNG）">Transparent Artifact Cutouts (Thumbnail-Ready PNG)</h2>
+      </div>
+      <div class="artifacts-grid">
+        <div class="asset-card">
+          <div class="asset-preview checker" onclick="openLightbox('./press-assets/artifacts/01-yongzheng-magpie-dish.png', 'Qing Yongzheng Lemon-Yellow Magpie & Plum Dish (1080×1080 RGBA PNG)')">
+            <img src="./press-assets/thumbs/artifacts/01-yongzheng-magpie-dish.png" alt="Yongzheng Magpie and Prunus Dish" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="Magpie &amp; Plum Dish" data-zh="柠檬黄地喜上眉梢盘">Magpie &amp; Plum Dish</div>
+              <div class="asset-sub">Qing &middot; Yongzheng &middot; PNG</div>
+            </div>
+            <a class="dl-link" href="./press-assets/artifacts/01-yongzheng-magpie-dish.png" download data-en="Download PNG ↓" data-zh="下载 PNG ↓">Download PNG ↓</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview checker" onclick="openLightbox('./press-assets/artifacts/02-qianlong-falangcai-bowl.png', 'Qianlong Falangcai Apricot Blossoms & Spring Swallows Bowl (1080×1080 RGBA PNG)')">
+            <img src="./press-assets/thumbs/artifacts/02-qianlong-falangcai-bowl.png" alt="Qianlong Falangcai Bowl" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="Falangcai Swallow Bowl" data-zh="乾隆珐琅彩杏林春燕碗">Falangcai Swallow Bowl</div>
+              <div class="asset-sub">Qing &middot; Qianlong &middot; PNG</div>
+            </div>
+            <a class="dl-link" href="./press-assets/artifacts/02-qianlong-falangcai-bowl.png" download data-en="Download PNG ↓" data-zh="下载 PNG ↓">Download PNG ↓</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview checker" onclick="openLightbox('./press-assets/artifacts/03-jiajing-wucai-fish-jar.png', 'Jiajing Wucai Fish & Aquatic Plants Covered Jar (1080×1080 RGBA PNG)')">
+            <img src="./press-assets/thumbs/artifacts/03-jiajing-wucai-fish-jar.png" alt="Jiajing Wucai Fish Jar" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="Wucai Fish Covered Jar" data-zh="明嘉靖五彩鱼藻纹盖罐">Wucai Fish Covered Jar</div>
+              <div class="asset-sub">Ming &middot; Jiajing &middot; PNG</div>
+            </div>
+            <a class="dl-link" href="./press-assets/artifacts/03-jiajing-wucai-fish-jar.png" download data-en="Download PNG ↓" data-zh="下载 PNG ↓">Download PNG ↓</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview checker" onclick="openLightbox('./press-assets/artifacts/04-yuan-blue-white-jar.png', 'Yuan Blue-and-White Guiguzi Descending the Mountain Jar (1080×1080 RGBA PNG)')">
+            <img src="./press-assets/thumbs/artifacts/04-yuan-blue-white-jar.png" alt="Yuan Blue and White Guiguzi Jar" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <div class="asset-title" data-en="Yuan Blue-and-White Jar" data-zh="元青花鬼谷子下山罐">Yuan Blue-and-White Jar</div>
+              <div class="asset-sub">Yuan Dynasty &middot; PNG</div>
+            </div>
+            <a class="dl-link" href="./press-assets/artifacts/04-yuan-blue-white-jar.png" download data-en="Download PNG ↓" data-zh="下载 PNG ↓">Download PNG ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review Codes & Usage Permission -->
+    <section id="codes" class="section-block">
+      <div class="press-footer-grid">
+        <div class="callout-card">
+          <h3 data-en="Review &amp; Creator Promo Codes" data-zh="媒体与博主评测兑换码">Review &amp; Creator Promo Codes</h3>
+          <p data-en="Porcelain is free to download with all 117 puzzles and the first 5 artifacts in 3D/AR playable right away. If you're a journalist, reviewer, or creator and would like to unlock the full 117-piece Curator's Pack (all 3D/AR models + permanent ad removal), email us and we'll send a promo code promptly." data-zh="《碎瓷修复》免费下载即可畅玩全 117 关拼图与前 5 件珍品 3D/AR。如果您是媒体编辑、评测人或视频创作者，想体验全 117 件 3D/AR 与无插屏广告的「馆长典藏包」，欢迎邮件联系，我们将尽快发放 App Store 兑换码。">
+            Porcelain is free to download with all 117 puzzles and the first 5 artifacts in 3D/AR playable right away. If you're a journalist, reviewer, or creator and would like to unlock the full 117-piece Curator's Pack (all 3D/AR models + permanent ad removal), email us and we'll send a promo code promptly.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-sm" href="mailto:bearzhangning@gmail.com?subject=%5BPress%5D%20Porcelain%20Curator%27s%20Pack%20Promo%20Code">
+              <span data-en="Email bearzhangning@gmail.com" data-zh="发送邮件至 bearzhangning@gmail.com">Email bearzhangning@gmail.com</span>
+            </a>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="copyText('bearzhangning@gmail.com')" data-en="Copy Email" data-zh="复制邮箱">Copy Email</button>
+          </div>
+        </div>
+
+        <div class="callout-card">
+          <h3 data-en="Press &amp; Monetization Permission" data-zh="媒体素材与视频收益授权">Press &amp; Monetization Permission</h3>
+          <p data-en="Press, reviewers, YouTubers, and streamers have full permission to publish, edit, and monetize gameplay footage, audio, screenshots, icons, and transparent artifact cutouts from Porcelain across articles, videos, livestreams, and social posts." data-zh="媒体编辑、评测机构及视频创作者（含 YouTube、Instagram、X 等平台）可自由使用、剪辑本页面提供的图标、高清截图、透明底文物素材以及游戏实机画面与音效，并允许开启内容商业化变现。">
+            Press, reviewers, YouTubers, and streamers have full permission to publish, edit, and monetize gameplay footage, audio, screenshots, icons, and transparent artifact cutouts from Porcelain across articles, videos, livestreams, and social posts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Nav -->
+    <footer class="footer-nav">
+      <div class="footer-links">
+        <a href="https://apps.apple.com/app/id6839572131" target="_blank" rel="noopener">App Store</a>
+        <span>&middot;</span>
+        <a href="./support.html" data-en="Support" data-zh="客服支持">Support</a>
+        <span>&middot;</span>
+        <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+        <span>&middot;</span>
+        <a href="./terms.html" data-en="Terms of Service" data-zh="用户协议">Terms of Service</a>
+        <span>&middot;</span>
+        <a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a>
+      </div>
+      <div>&copy; 2026 Porcelain Atelier</div>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" onclick="closeLightboxOnBackdrop(event)">
+    <button class="lightbox-close" type="button" aria-label="Close" onclick="closeLightbox()">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <a id="lightbox-download" class="btn btn-primary btn-sm" href="#" download>Download HD ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // Optional Video Config:
+    // Once your 15-30s Gameplay + AR trailer is uploaded to YouTube, paste the
+    // 11-character YouTube video ID below (e.g. "dQw4w9WgXcQ") and the Video
+    // section will automatically render an embedded HD player.
+    // =========================================================================
+    var TRAILER_YOUTUBE_ID = "";
+
+    (function initVideo() {
+      if (!TRAILER_YOUTUBE_ID) return;
+      var embed = document.getElementById("video-embed-container");
+      var card = document.getElementById("video-broll-card");
+      embed.innerHTML =
+        '<iframe src="https://www.youtube-nocookie.com/embed/' +
+        encodeURIComponent(TRAILER_YOUTUBE_ID) +
+        '?rel=0" title="Porcelain Gameplay & AR Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+      embed.classList.remove("hidden");
+      card.classList.add("hidden");
+    })();
+
+    var currentLang = "en";
+
+    function setLang(lang) {
+      currentLang = lang === "zh" ? "zh" : "en";
+      document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
+      document.getElementById("btn-en").classList.toggle("active", currentLang === "en");
+      document.getElementById("btn-zh").classList.toggle("active", currentLang === "zh");
+
+      var nodes = document.querySelectorAll("[data-en][data-zh]");
+      for (var i = 0; i < nodes.length; i++) {
+        nodes[i].innerHTML = nodes[i].getAttribute(currentLang === "zh" ? "data-zh" : "data-en");
+      }
+    }
+
+    function setShotTab(device) {
+      var isIpad = device === "ipad";
+      document.getElementById("tab-iphone").classList.toggle("active", !isIpad);
+      document.getElementById("tab-ipad").classList.toggle("active", isIpad);
+      document.getElementById("panel-iphone").classList.toggle("hidden", isIpad);
+      document.getElementById("panel-ipad").classList.toggle("hidden", !isIpad);
+    }
+
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        el.classList.remove("show");
+      }, 2200);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast(currentLang === "zh" ? "已复制到剪贴板" : "Copied to clipboard");
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(currentLang === "zh" ? "已复制到剪贴板" : "Copied to clipboard");
+      }
+    }
+
+    function copyById(id) {
+      var el = document.getElementById(id);
+      if (el) copyText(el.innerText.trim());
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-img").alt = caption || "";
+      document.getElementById("lightbox-caption").textContent = caption || "";
+      document.getElementById("lightbox-download").href = src;
+      document.getElementById("lightbox").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function closeLightboxOnBackdrop(e) {
+      if (e.target && e.target.id === "lightbox") closeLightbox();
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = (params.get("lang") || "").toLowerCase();
+      // Default to English for international press unless explicitly ?lang=zh
+      setLang(q.startsWith("zh") ? "zh" : "en");
+    })();
+  </script>
+</body>
+</html>
