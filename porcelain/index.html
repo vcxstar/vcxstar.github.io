@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6839572131">
+<title>Porcelain: Restore Pottery 3D — Find the missing shard</title>
+<meta name="description" content="Try a porcelain puzzle in your browser. Restore 117 pieces of Chinese pottery for free on iPhone and iPad. View the first five in 3D and AR for free.">
+<link rel="canonical" href="https://vcxstar.github.io/porcelain/">
+<link rel="icon" href="./press-assets/brand/Porcelain-AppIcon-Rounded-1024.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Porcelain — Which shard fits?">
+<meta property="og:description" content="Follow the painted lines. Pick the missing piece and challenge a friend.">
+<meta property="og:url" content="https://vcxstar.github.io/porcelain/">
+<meta property="og:image" content="https://vcxstar.github.io/porcelain/press-assets/brand/og-cover-1200x630.jpg">
+<style>
+:root{color:#102f43;background:#e1eee9;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  --serif:"Iowan Old Style",Palatino,"Songti SC","Yu Mincho",Georgia,serif;
+  --ink:#102f43;--accent:#1c564f;--line:#adc8c1;--white:#fbfdfa}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(92%,1080px);min-height:100vh;display:flex;flex-direction:column}
+header,footer,.actions,#choices{display:flex;align-items:center;gap:18px}
+header{justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:11px;font:600 26px var(--serif)}
+select,button,a{color:inherit;font:inherit;cursor:pointer;text-underline-offset:4px}
+button,select{background:transparent;border:none}
+select{font-size:15px;padding:9px}
+:focus-visible{outline:3px solid #246fc3;outline-offset:4px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin:auto 0;padding:4vh 0}
+h1{font:500 clamp(48px,5.9vw,80px)/1.07 var(--serif);letter-spacing:-.035em;margin:0 0 20px;text-wrap:balance}
+#intro{max-width:40ch;color:#315951;font-size:18px;margin:0 0 30px}
+#install{display:inline-block;padding:15px 26px;background:var(--accent);border-radius:14px;color:white;text-decoration:none;font-weight:600}
+#install:hover{background:var(--ink)}
+#detail{font-size:14px;color:#365a55;max-width:48ch;margin:18px 0}
+#game{text-align:center;min-width:0}
+#game.loading{visibility:hidden}
+#stage{position:relative;width:min(100%,440px,48vh);margin:auto;aspect-ratio:1;
+  background:radial-gradient(closest-side,#fff 40%,transparent)}
+#vessel{display:block;width:100%;height:100%;filter:drop-shadow(0 12px 11px #163a4526)}
+#hole,.shard{clip-path:polygon(0 17%,41% 0,100% 29%,86% 63%,91% 80%,37% 100%,8% 69%,17% 46%)}
+#hole{position:absolute;width:25%;height:25%;background:var(--ink)}
+#status{font:600 20px/1.25 var(--serif);margin:18px 0 15px;min-height:1.25em}
+#choices,.actions{justify-content:center;gap:12px}
+#choices button{position:relative;width:min(27%,108px);aspect-ratio:1;padding:5px;border:1px solid var(--line);border-radius:16px;background:#ffffff70}
+#choices button:enabled:hover{border-color:var(--accent);background:var(--white)}
+#choices button:disabled{opacity:.28;cursor:default}
+.shard{display:block;width:100%;height:100%;background-size:400% 400%}
+.actions button{min-height:44px;text-decoration:underline}
+#share{font-weight:600;color:var(--accent)}
+#copy{max-width:100%;width:340px;padding:10px}
+footer{flex-wrap:wrap;border-top:1px solid var(--line);padding:20px 0;font-size:14px;color:#315951}
+footer a:last-child{margin-left:auto}
+[hidden]{display:none!important}
+@media(max-width:760px){
+  header{padding:10px 0}.brand{font-size:21px}.brand svg{width:27px}
+  main{display:flex;flex-direction:column;padding:14px 0;text-align:center;gap:12px}
+  #info{display:contents}h1{font-size:clamp(31px,8vw,48px);margin:0;order:0}
+  #game{order:1;width:100%}#stage{width:min(80vw,34vh,345px)}
+  #choices button{width:min(24%,86px)}#status{margin:9px 0;font-size:18px}
+  #install{order:2;width:min(100%,350px);padding:13px 12px}
+  #intro{order:3;margin:4px 0;font-size:16px}#detail{order:4;margin:0}
+  footer{justify-content:center;gap:12px}footer a:last-child{margin:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="40" viewBox="0 0 34 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2h16l-2 8Q38 15 26 35v3H8v-3Q-4 15 11 10Z"/><path d="M11 10h12M8 35h18M4 20q6-7 13 0t13 0M4 24q6-7 13 0t13 0"/></svg>Porcelain</div>
+  <select aria-label="Language" id="language">
+    <option value="en">English</option><option value="zh-Hant">繁體中文</option>
+    <option value="zh-Hans">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option>
+  </select>
+</header>
+<main>
+  <div id="info">
+    <h1 id="title">Which shard fits?</h1>
+    <p id="intro">Restore 117 pieces of Chinese porcelain for free on iPhone and iPad. Follow the painted lines and listen for the click as each shard fits.</p>
+    <a id="install" href="https://apps.apple.com/app/id6839572131">Get Porcelain free on the App Store</a>
+    <p id="detail">Explore the first five pieces in 3D and life-size AR for free on compatible devices. Ads and optional purchases. No subscription.</p>
+  </div>
+  <section id="game" class="loading" aria-labelledby="title">
+    <div id="stage"><img id="vessel" alt="" width="440" height="440"><div id="hole"></div></div>
+    <div id="status" role="status"></div>
+    <div id="choices"></div>
+    <div class="actions"><button id="share"></button><button id="next"></button></div>
+    <input hidden readonly id="copy" aria-label="Puzzle URL">
+  </section>
+</main>
+<footer><a href="./press.html">Press kit</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="mailto:bearzhangning@gmail.com">bearzhangning@gmail.com</a></footer>
+<script>
+const $ = id => document.getElementById(id);
+const texts = {
+  en: ['Which shard fits?', 'Tap the missing piece', 'Check the pattern and try again', 'Restored!', 'Challenge a friend', 'Next puzzle', 'Link copied', 'Shard',
+    $('intro').textContent, $('install').textContent, $('detail').textContent,
+    ['Blue and white jar','Swallow bowl','Fish jar','Magpie dish']],
+  'zh-Hans': ['哪片瓷正好合上？','点选缺失的那一片','再看看纹样的走向','修复完成','分享给朋友','下一题','链接已复制','碎片',
+    '在 iPhone 和 iPad 上免费拼回 117 件中国瓷器。沿着花枝寻找下一片，听瓷片合拢时清脆的一响。','前往 App Store 免费下载',
+    '前 5 件可在兼容设备上免费旋转细看 3D 模型，也能用 AR 原大陈列。含广告和可选内购，无订阅。',
+    ['元青花罐','杏林春燕碗','五彩鱼藻罐','喜上眉梢盘']],
+  'zh-Hant': ['哪一片剛好吻合？','點選缺少的那一片','再看看花紋的走向','修復完成','分享給朋友','下一題','已複製連結','碎片',
+    '在 iPhone 和 iPad 上免費拼回 117 件中國瓷器。沿著花枝找下一片，聽瓷片合攏時清脆的一響。','前往 App Store 免費下載',
+    '前 5 件可在相容裝置上免費旋轉細看 3D 模型，也能用 AR 原尺寸陳列。含廣告與選購項目，無訂閱。',
+    ['元青花罐','杏林春燕碗','五彩魚藻罐','喜上眉梢盤']],
+  ja: ['ぴったり合うのはどれ？','欠けた部分に合う破片をタップ','絵柄のつながりを見てみよう','完成！','友だちに出題','次の問題','リンクをコピーしました','破片',
+    'iPhoneとiPadで、中国の陶磁器117点を無料で組み立てよう。枝の先をたどり、破片が重なる澄んだ音に耳を傾けて。','App Storeで無料ダウンロード',
+    '対応端末では最初の5点を無料で3D鑑賞し、実物大のARで飾れます。広告とアプリ内課金あり。定期購入なし。',
+    ['青花の壺','ツバメの碗','魚の五彩壺','カササギの皿']],
+  ko: ['어떤 조각이 맞을까요?','빈자리에 맞는 조각을 고르세요','무늬가 이어지는지 다시 살펴보세요','복원 완료!','친구에게 공유','다음 문제','링크 복사 완료','조각',
+    'iPhone과 iPad에서 중국 도자기 117점을 무료로 맞춰 보세요. 나뭇가지를 따라 조각을 이을 때마다 맑은 소리가 울려요.','App Store에서 무료 다운로드',
+    '지원 기기에서 첫 5점은 무료로 3D로 감상하고 실제 크기의 AR로 전시할 수 있어요. 광고와 선택적 앱 내 구입 포함. 구독 없음.',
+    ['청화 항아리','제비무늬 그릇','물고기무늬 항아리','까치무늬 접시']]
+};
+const art = ['04-yuan-blue-white-jar','02-qianlong-falangcai-bowl','03-jiajing-wucai-fish-jar','01-yongzheng-magpie-dish'];
+const query = new URLSearchParams(location.search);
+const locale = (query.get('lang') || navigator.language).toLowerCase();
+$('language').value = locale.startsWith('zh') ? (/hant|tw|hk|mo/.test(locale) ? 'zh-Hant':'zh-Hans')
+  : ['ja','ko'].includes(locale.slice(0,2)) ? locale.slice(0,2) : 'en';
+// Four objects, three gaps and three positions for the correct answer.
+// The number in a shared URL keeps the puzzle identical across time zones.
+const seed = query.get('p');
+let puzzle = /^\d{1,2}$/.test(seed) ? Number(seed)%36 : (Math.floor(Date.now()/86400000)+2)%36;
+let message = 1;
+// A short ceramic click, created only after the first successful match.
+let audio;
+function chime(){
+  if(!window.AudioContext)return;
+  audio ??= new AudioContext();
+  if(audio.state==='suspended')audio.resume().catch(()=>{});
+  const now=audio.currentTime;
+  for(const hz of [1290,2680,3950]){
+    const tone=audio.createOscillator(), gain=audio.createGain();
+    tone.frequency.value=hz;
+    gain.gain.setValueAtTime(0,now);
+    gain.gain.linearRampToValueAtTime(70/hz,now+.003);
+    gain.gain.exponentialRampToValueAtTime(.0001,now+.24);
+    tone.connect(gain).connect(audio.destination);
+    tone.start(now);
+    tone.stop(now+.25);
+  }
+}
+function translate(){
+  const lang = $('language').value;
+  document.documentElement.lang = lang;
+  const t = texts[lang];
+  for(const [id,i] of Object.entries({title:0,share:4,next:5,intro:8,install:9,detail:10})) $(id).textContent=t[i];
+  const name = t[11][puzzle%4];
+  $('vessel').alt = name;
+  $('status').textContent = message===3 ? t[3]+' · '+name : t[message];
+  Array.from($('choices').children).forEach((button,i)=>button.setAttribute('aria-label',t[7]+' '+(i+1)));
+}
+function play(){
+  const item=puzzle%4, gap=Math.floor(puzzle/4)%3, answer=(Math.floor(puzzle/12)+item+gap)%3;
+  const src='./press-assets/thumbs/artifacts/'+art[item]+'.png';
+  const xs=[23,37.5,52], ys=[34,43,33];
+  $('game').classList.add('loading');
+  $('vessel').onload=()=>{ $('game').classList.remove('loading'); };
+  $('vessel').onerror=()=>{ $('game').hidden=true; $('title').textContent='Porcelain'; };
+  $('vessel').src=src;
+  $('hole').hidden=false;
+  $('hole').style.left=xs[gap]+'%';
+  $('hole').style.top=ys[gap]+'%';
+  $('copy').hidden=true;
+  $('choices').replaceChildren();
+  message=1;
+  for(let i=0;i<3;i++){
+    const pos=(i-answer+gap+3)%3;
+    const button=document.createElement('button');
+    const shard=document.createElement('span');
+    shard.className='shard';
+    // CSS background-position is relative to the excess image size.
+    shard.style.backgroundImage='url('+src+')';
+    shard.style.backgroundPosition=(xs[pos]/.75)+'% '+(ys[pos]/.75)+'%';
+    button.append(shard);
+    button.onclick=()=>{
+      button.disabled=true;
+      if(i===answer){
+        $('hole').hidden=true;
+        for(const b of $('choices').children)b.disabled=true;
+        button.style.opacity='1';
+        message=3;
+      }else message=2;
+      translate();
+      if(message===3)chime();
+    };
+    $('choices').append(button);
+  }
+  translate();
+}
+$('language').onchange=translate;
+$('next').onclick=()=>{puzzle=(puzzle+1)%36;play()};
+$('share').onclick=async()=>{
+  const url='https://vcxstar.github.io/porcelain/?p='+puzzle;
+  if(navigator.share){
+    try{await navigator.share({title:'Porcelain',text:$('title').textContent,url});return}
+    catch(error){if(error.name==='AbortError')return}
+  }
+  try{await navigator.clipboard.writeText(url);$('share').textContent=texts[$('language').value][6]}
+  catch{ $('copy').value=url; $('copy').hidden=false; $('copy').select() }
+};
+play();
+</script>
+</body>
+</html>
