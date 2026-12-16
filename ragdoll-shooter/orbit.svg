@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250">
+<defs>
+ <linearGradient id="night"><stop stop-color="#102445"/><stop offset="1" stop-color="#195483"/></linearGradient>
+ <linearGradient id="sea" x2=".3" y2="1"><stop stop-color="#099fa9"/><stop offset="1" stop-color="#165881"/></linearGradient>
+ <path id="star" fill="#86f7ee" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
+</defs>
+<path fill="url(#night)" d="M0 0H920V250H0Z"/>
+<circle cx="866" cy="233" r="203" fill="url(#sea)"/>
+<circle cx="866" cy="233" r="205" fill="none" stroke="#65f3ed" stroke-width="3" opacity=".6"/>
+<g fill="none" stroke="#aadcf9" opacity=".5">
+ <ellipse rx="514" ry="87" transform="rotate(-20 729 126)" cx="729" cy="126"/>
+ <ellipse rx="499" ry="79" transform="rotate(-20 729 126)" cx="729" cy="126" stroke-dasharray="4 7"/>
+</g>
+<use href="#star" x="44" y="36"/><use href="#star" x="544" y="170"/><use href="#star" x="591" y="51"/><use href="#star" x="891" y="94"/>
+<path d="M492 86L573 25" stroke="#fff" opacity=".5" stroke-width="1.5"/>
+<circle cx="493" cy="85" r="3" fill="#ffbc61"/>
+<path d="M58 225L100 196M99 233L122 216M826 46L883 11" stroke="#fff" opacity=".3" stroke-linecap="round" stroke-width="2"/>
+</svg>
